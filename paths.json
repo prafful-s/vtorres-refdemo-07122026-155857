@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en:/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en/:/en/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr/:/fr/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr:/fr",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es/:/es/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es:/es",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja/:/ja/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja:/ja",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de/:/de/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de:/de",
-    "/content/696f3e84bf795426d5d1d8e7/configuration:/.helix/config.json",
-    "/content/696f3e84bf795426d5d1d8e7/metadata:/metadata.json",
-    "/content/696f3e84bf795426d5d1d8e7/redirects:/redirects.json",
-    "/content/696f3e84bf795426d5d1d8e7/placeholders:/placeholders.json"
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/en:/",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/en/:/en/",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/fr/:/fr/",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/fr:/fr",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/es/:/es/",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/es:/es",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/ja/:/ja/",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/ja:/ja",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/de/:/de/",
+    "/content/vtorres/sf_wcsc-20261207-105809/language-masters/de:/de",
+    "/content/vtorres/sf_wcsc-20261207-105809/configuration:/.helix/config.json",
+    "/content/vtorres/sf_wcsc-20261207-105809/metadata:/metadata.json",
+    "/content/vtorres/sf_wcsc-20261207-105809/redirects:/redirects.json",
+    "/content/vtorres/sf_wcsc-20261207-105809/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/696f3e84bf795426d5d1d8e7/",
-    "/content/dam/696f3e84bf795426d5d1d8e7/"
+    "/content/vtorres/sf_wcsc-20261207-105809/",
+    "/content/dam/vtorres/sf_wcsc-20261207-105809/"
   ]
 }
